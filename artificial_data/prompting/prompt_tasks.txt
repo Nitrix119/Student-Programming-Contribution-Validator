@@ -1,0 +1,13 @@
+Generate 200 unique programming tasks which fall under the category of "Stylistic changes and developing features on the frontend of the project".
+
+These tasks should NOT be able to fall under any of the categories of:
+'''
+Developing features in the backend of the project.
+Setting up and handling APIs or databases.
+Fixing bugs or errors in the code.
+Testing the code or writing unit tests.
+Performing code reviews.
+'''
+
+Present the output as a python-style list of strings and do not output any other content.
+Each of the tasks should be fairly distinct, covering a wide range of tasks which a developer might work on if they have been assigned to the specified category.

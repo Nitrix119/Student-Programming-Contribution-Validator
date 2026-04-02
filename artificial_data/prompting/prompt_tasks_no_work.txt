@@ -1,0 +1,16 @@
+Generate 200 unique tasks which fall under the category of "no programming work done".
+These should be the sort of things a student at university might be expected to have done extremely early on into a large scale group project.
+The type of tasks should be things like finding a group, choosing a project, writing a project plan or presentation, attending meetings with their team or client, or other organization or paperwork tasks that fit the description.
+
+These tasks should NOT be able to fall under any of the categories of:
+'''
+Developing features in the backend of the project
+Setting up and handling APIs or databases.
+Fixing bugs or errors in the code.
+Testing the code or writing unit tests.
+Performing code reviews.
+Stylistic changes and developing features on the frontend of the project.
+'''
+
+Present the output as a python-style list of strings and do not output any other content.
+Each of the tasks should be fairly distinct, covering a wide range of things which a student might reasonably have been doing before they and their team have begun the actual programming work.

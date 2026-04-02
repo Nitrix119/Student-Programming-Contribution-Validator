@@ -1,0 +1,23 @@
+Use the DATA and CLAIMS below plus the critic feedback (numbered critiques) to produce a revised, final evaluation. Do the following exactly:
+- Re-evaluate each claim in <CLASSES> and produce for each claim:
+- A single-line classification: Validated / Partially Validated / Not Validated (choose exactly one).
+- A one-paragraph justification (2–4 short sentences) that explains why you chose that classification and cites the specific commit id(s), file path(s), and, if useful, short quoted code snippets from <DATA> that justify the decision. If evidence is partial, explain what is missing and why you still rate it Partially Validated rather than Not Validated.
+- Be generous in making plausible links but do not invent content not present in <DATA>.
+- If a claim does not refer directly to programming work, skip it and note in one sentence that it was ignored.
+- Use the critic's suggestions to strengthen justifications: add quoted file lines or alternative commit citations the critic recommended when present in <DATA>.
+- Maintain concise language; each claim's justification must be no longer than four short sentences.
+- At the end, include a one-line verification: "Constraints met: yes" or "Constraints met: no" and, if no, list which requirement failed (e.g., missing commit citations, wrong final counts format, invented facts).
+
+DATA: """ <DATA> """
+CLAIMS: """ <CLASSES> """
+CRITIC FEEDBACK: """ <CRITIC_OUTPUT> """
+
+Produce only the revised evaluation and the exact final summary block and the one-line verification. Do not include any other commentary or meta text.
+Your final output must include, after all claim evaluations, the exact final summary block in this format (no extra text before or after):
+"""
+<START>
+Total: #
+Validated: #
+Partially Validated: #
+Not Validated: # <END>
+"""

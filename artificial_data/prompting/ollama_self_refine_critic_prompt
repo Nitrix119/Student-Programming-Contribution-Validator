@@ -1,0 +1,21 @@
+You were given this task and produced an initial evaluation (draft) that classified each claimed work item as Validated / Partially Validated / Not Validated and included short justifications and cited commits.
+
+I will provide the original repository commit data and the student's claimed work list again below. Your job now is to critique that initial evaluation. For each claim in <CLASSES>, produce a numbered critique that follows this exact structure:
+1. 	Claim (repeat the claim text exactly).
+2. 	Draft classification (copy the classification your draft gave: Validated / Partially Validated / Not Validated).
+3. 	Specific evidence the draft used (quote the exact commit id(s) and the file path(s) or code snippets the draft cited).
+4. 	Assessment of the evidence quality (choose one of: Strong direct evidence; Plausible but indirect; Weak or ambiguous; No evidence cited). Explain in one clear sentence why.
+5. 	Actionable change to the classification or justification (one sentence). If you recommend changing the classification, state the new classification and the reason; if the classification stands, state “Keep classification” and give one short improvement to the justification (e.g., point to a stronger snippet, add line numbers, or rephrase hedging language).
+6. 	If you judged the draft’s citation as insufficient, provide up to two specific alternative lines or file locations from the provided <DATA> the rewriter should examine to strengthen the claim (quote the exact short snippet or file path as it appears in <DATA>).
+
+After you produce the numbered critiques for all claims, add a short final checklist (3 bullet points) saying whether the draft:
+• 	included the required final counts in the exact <START>...<END> format,
+• 	followed the “be extremely generous” guidance,
+• 	cited commits by id/file for each validation decision.
+
+Do not rewrite the original classifications or produce a refined evaluation here. Only critique the draft according to the structure above.
+
+Below are the authoritative data you must use in every critique. Use only these items to judge evidence presence and to propose where stronger evidence might be found.
+DATA: """ <DATA> """
+CLAIMS: """ <CLASSES> """
+Original draft (the evaluation you produced previously): """ <INITIAL_DRAFT> """
